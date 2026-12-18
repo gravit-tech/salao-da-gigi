@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Salão da Gigi</title>
+<meta name="claude:search" content="Site de um salão de beleza chamado Salão da Gigi, com cor, corte e tratamento capilar. Abre com uma capa escura e o nome em letras grandes, mostra serviços com preços, uma comparação de antes e depois da coloração, equipe, trabalhos recentes, avaliações e agendamento por WhatsApp. Visual marrom-chocolate e branco, no estilo de um site editorial de salão.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@400;500&family=Newsreader:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Fotos: troque o fundo (--g / .hbg / .fbg) por background-image:url(...) nas suas fotos reais. -->
+<header class="hero" id="topo">
+ <div class="hbg"></div>
+ <nav class="nav"><a class="logo" href="#topo">Salão da Gigi</a>
+  <div><a href="#servicos">Serviços</a><a href="#cor">Cor e loiros</a><a href="#equipe">Equipe</a></div>
+  <div><a class="ag" href="#agendar">Agendar <svg width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor"><rect x="1" y="2" width="10" height="9" rx="1"/><path d="M1 5h10M4 1v2M8 1v2"/></svg></a><a href="#agendar">Contato</a></div></nav>
+ <div class="hc"><p class="pre">salão da</p><h1 class="wm"><span>gigi</span></h1><p class="sal">( SALÃO DE BELEZA )</p></div>
+ <p class="tag">Cor, corte e cuidado para um<br>cabelo mais saudável e expressivo.<br><a href="#cor">Descubra</a></p>
+</header>
+
+<section class="intro rv">
+ <h2>Um salão de cabelo <span class="th g2"></span> onde a cor <span class="th g4"></span> sai do jeito que você pediu, com diagnóstico antes da tinta <span class="th g5"></span> <em>e hora marcada para cada etapa.</em></h2>
+ <div class="facts"><span>Teste de mecha em toda coloração</span><span>Tonalizante incluso no loiro</span><span>Retoque de cor em 30 dias sem custo</span></div>
+</section>
+
+<section class="corw" id="cor">
+ <div class="panel" id="panel">
+  <div class="pt"><p class="eb" style="text-align:center">Cor e loiros</p>
+   <h2>Loiro, ruivo ou moreno,<br><em>com teste de mecha</em></h2>
+   <div class="cols"><p>A colorista olha a base, o histórico de química e testa uma mecha antes de abrir a tinta. O diagnóstico leva 15 minutos e vem incluso.</p><p>O tom é escolhido na cartela com você, do platinado ao preto azulado. Se o loiro sair com fundo amarelo, o tonalizante é refeito sem custo em até 30 dias.</p></div>
+   <div class="pr"><div><small>Coloração</small><b>a partir de R$ 190</b></div><div><small>Mechas e balayage</small><b>a partir de R$ 420</b></div><div><small>Tonalizante</small><b>a partir de R$ 120</b></div></div>
+   <a class="btn" href="#agendar">Agendar diagnóstico</a></div>
+  <div class="cmp" id="cmp">
+   <div class="l bf"></div><div class="l af"></div><div class="bar"></div><span class="pill">Antes&nbsp; Depois</span>
+   <div class="tabs" id="tabs"><button aria-pressed="true">Mel → Platinado</button><button aria-pressed="false">Castanho → Acobreado</button><button aria-pressed="false">Loiro → Chocolate</button></div>
+   <input type="range" min="4" max="96" value="50" id="rng" aria-label="Comparar antes e depois">
+  </div>
+ </div>
+</section>
+
+<section class="sv" id="servicos">
+ <h2>Do corte ao penteado,<br><em>com preço na mesa</em></h2>
+ <div class="s3">
+  <div><div class="ph g1" data-s=".03"></div><h3>Corte</h3><ul><li>Corte feminino<span>a partir de R$ 140</span></li><li>Corte masculino<span>R$ 80</span></li><li>Franja<span>R$ 40</span></li><li>Escova<span>a partir de R$ 70</span></li></ul></div>
+  <div style="margin-top:44px"><div class="ph g6" data-s=".07"></div><h3>Cor</h3><ul><li>Coloração<span>a partir de R$ 190</span></li><li>Mechas e balayage<span>a partir de R$ 420</span></li><li>Retoque de raiz<span>R$ 150</span></li><li>Tonalizante<span>R$ 120</span></li></ul></div>
+  <div style="margin-top:88px"><div class="ph g3" data-s=".1"></div><h3>Tratamento</h3><ul><li>Hidratação<span>R$ 110</span></li><li>Reconstrução<span>R$ 160</span></li><li>Penteado<span>a partir de R$ 180</span></li><li>Babyliss<span>R$ 90</span></li></ul></div>
+ </div>
+ <ul class="mais"><li class="eb">Também no salão</li><li>Cílios fio a fio<span>R$ 190</span></li><li>Design de sobrancelha<span>R$ 60</span></li><li>Maquiagem<span>a partir de R$ 220</span></li><li>Manicure e pedicure<span>R$ 75</span></li></ul>
+</section>
+
+<section class="eq" id="equipe">
+ <div class="eqi">
+  <div><p class="eb">Equipe</p><h2>Quatro profissionais,<br><em>uma cliente por vez</em></h2><p class="t">Quem faz o diagnóstico é quem aplica a cor e finaliza. Cada horário é de uma pessoa só, sem troca no meio do atendimento.</p><a class="btn" href="#agendar">Ver horários</a></div>
+  <div class="cards" id="cards">
+   <div class="cd" style="--x:60px;--y:0px;--r:-4deg;left:0;top:0" data-s=".04"><div class="ph g7"></div><b>Gigi Prado</b><small>Colorista e sócia</small></div>
+   <div class="cd" style="--x:0px;--y:40px;--r:5deg;left:50%;top:0" data-s=".09"><div class="ph g1"></div><b>Caio Nunes</b><small>Cabeleireiro</small></div>
+   <div class="cd" style="--x:-10px;--y:0px;--r:-5deg;left:0;top:250px" data-s=".12"><div class="ph g6"></div><b>Lívia Sá</b><small>Cílios e sobrancelha</small></div>
+   <div class="cd" style="--x:50px;--y:30px;--r:3deg;left:42%;top:290px" data-s=".06"><div class="ph g2"></div><b>Duda Reis</b><small>Maquiagem e penteado</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="wk rv" id="trabalhos">
+ <p class="eb" style="color:var(--mute)">Trabalhos recentes</p>
+ <h2 style="margin-top:10px">O tom que ela pediu,<br><em>do jeito que saiu</em></h2>
+ <div class="gal">
+  <figure class="n" data-s=".03"><div class="ph g4" style="aspect-ratio:3/4"></div>Balayage mel · 4 h</figure>
+  <figure class="m" data-s=".08"><div class="ph g5" style="aspect-ratio:3/4.3"></div>Acobreado 7.44 · 2 h 30</figure>
+  <p class="cap" data-s=".05">Fotos das clientes da semana, tiradas no salão, com o tempo de cadeira de cada atendimento.</p>
+  <figure class="n" data-s=".02"><div class="ph g3" style="aspect-ratio:1"></div>Chanel com franja · 1 h</figure>
+ </div>
+ <div class="rate"><big>4,9</big><small>de 612 avaliações</small></div>
+ <div class="qs"><p>“Pedi um loiro sem fundo amarelo e saí com o tom da foto que levei. Voltei em três semanas só para mostrar.”<small>Marina T. · mechas</small></p><p>“A Gigi testou uma mecha antes e me disse que o ruivo pegaria mais forte. Pegou, e ficou melhor.”<small>Carla B. · acobreado</small></p><p>“Corto com o Caio há dois anos. Chego, ele já sabe a altura da franja.”<small>Renata L. · corte</small></p></div>
+</section>
+
+<section class="bk" id="agendar">
+ <h2>Agende pelo WhatsApp,<br><em>resposta em até 1 hora</em></h2>
+ <div class="st"><div><i>1</i><span>Escolha o serviço<small>Pela lista ou no formulário abaixo.</small></span></div><div><i>2</i><span>Confirmamos pelo WhatsApp<small>Com o horário e a profissional.</small></span></div><div><i>3</i><span>Diagnóstico na chegada<small>15 minutos antes de qualquer química.</small></span></div></div>
+ <div class="bg">
+  <div class="ph g8"></div>
+  <div class="inf"><p><span class="eb">Endereço</span>Rua das Acácias, 214 · sala 2<br>Campinas, SP</p><p><span class="eb">Horário</span>Ter a sex · 9h às 20h<br>Sáb · 8h às 18h<br>Dom e seg · fechado</p><p><span class="eb">Contato</span>WhatsApp (19) 90000-0000<br>oi@salaodagigi.exemplo</p></div>
+  <form id="f"><input name="n" placeholder="Nome" aria-label="Nome" required><input name="t" placeholder="WhatsApp" aria-label="WhatsApp" inputmode="tel">
+   <select name="s" aria-label="Serviço"><option>Coloração</option><option>Mechas e balayage</option><option>Corte</option><option>Tratamento</option><option>Cílios e sobrancelha</option><option>Maquiagem e penteado</option></select>
+   <div class="per"><label><input type="radio" name="p" value="manhã"><span>Manhã</span></label><label><input type="radio" name="p" value="tarde" checked><span>Tarde</span></label><label><input type="radio" name="p" value="noite"><span>Noite</span></label></div>
+   <textarea name="m" placeholder="Mensagem (opcional)" aria-label="Mensagem"></textarea>
+   <div class="sub"><button type="submit">Pedir horário</button><a href="https://wa.me/5519900000000" target="_blank" rel="noopener">ou chamar no WhatsApp</a></div></form>
+ </div>
+</section>
+
+<footer class="foot" id="foot">
+ <div class="fbg"></div>
+ <div class="fcard">
+  <div class="fg">
+   <div class="big">O tom que você pediu,<br><em>com hora marcada.</em><br><a class="btn" href="#agendar" style="font-family:var(--sans)">Agendar horário</a></div>
+   <div><h3>Site</h3><a href="#servicos">Serviços</a><br><a href="#cor">Cor e loiros</a><br><a href="#equipe">Equipe</a><br><a href="#trabalhos">Trabalhos</a><br><a href="#agendar">Contato</a></div>
+   <div><h3>Horário</h3>Ter a sex · 9h às 20h<br>Sáb · 8h às 18h<br>Dom e seg · fechado</div>
+   <div><h3>Salão</h3>Rua das Acácias, 214 · sala 2<br>WhatsApp (19) 90000-0000<br>oi@salaodagigi.exemplo<br>Instagram @salaodagigi</div>
+  </div>
+  <div class="fw" aria-hidden="true">gigi</div>
+  <div class="fb"><span>© 2026 Salão da Gigi</span><a href="#topo">Voltar ao topo ↑</a></div>
+ </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
